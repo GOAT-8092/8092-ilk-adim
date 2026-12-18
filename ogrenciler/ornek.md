@@ -1,5 +1,5 @@
-# Ad Soyad
+# Mehmet Ali Soydan
 
-- **Okul ve sınıf:** 
-- **Bildiğin programlama dilleri:** (bilmiyorsan "henüz yok" yaz, sorun değil)
-- **Bu sezon ne öğrenmek istiyorsun:** 
+- **Okul ve sınıf:**  10/A
+- **Bildiğin programlama dilleri:** (Python, Lua, C# )
+- **Bu sezon ne öğrenmek istiyorsun:**  Ögrendiklerim var zaten Ögrenmek yerine kendimi gelistirmek isterim
